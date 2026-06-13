@@ -1,0 +1,9 @@
+global using GreenCarWash.Models;
+global using GreenCarWash.Models.DTOs.Request;
+global using GreenCarWash.Models.DTOs.Response;
+global using GreenCarWash.Services.Interfaces;
+global using GreenCarWash.Exceptions;
+global using GreenCarWash.Models.Entities;
+global using GreenCarWash.Models.Enums;
+global using Microsoft.AspNetCore.Authorization;
+global using Microsoft.AspNetCore.Mvc;

@@ -1,0 +1,28 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.DotSettings.user
+*.nupkg
+*.cache
+*.log
+*.vs/
+.vscode/
+
+## Secrets — DO NOT COMMIT
+GreenCarWash/appsettings.json
+
+## Logs
+Logs/
+
+## src folder (separate version — not tracked)
+src/
+
+## Claude config
+.claude/
+
+## OS files
+Thumbs.db
+.DS_Store
