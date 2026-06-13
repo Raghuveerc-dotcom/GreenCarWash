@@ -1,6 +1,6 @@
 # GreenCarWash — On-Demand Car Wash API
 
-A **.NET 8** ASP.NET Core Web API for managing an on-demand car wash service. Handles user authentication, booking, payments (Razorpay + mock), notifications, and admin reporting.
+A **.NET 10** ASP.NET Core Web API for managing an on-demand car wash service. Handles user authentication, booking, payments (Razorpay + mock), notifications, and admin reporting.
 
 ---
 
@@ -8,7 +8,7 @@ A **.NET 8** ASP.NET Core Web API for managing an on-demand car wash service. Ha
 
 | Layer | Technology |
 |-------|-----------|
-| Runtime | .NET 8 |
+| Runtime | .NET 10 |
 | Framework | ASP.NET Core Web API |
 | Database | SQL Server + Entity Framework Core 8 |
 | Auth | ASP.NET Core Identity + JWT Bearer |
@@ -57,7 +57,7 @@ GreenCarWash.sln
 
 ## Prerequisites
 
-- [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+- [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 - [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) (LocalDB, Express, Developer, or full edition)
 - (Optional) [Visual Studio 2022](https://visualstudio.microsoft.com/) or any C# IDE
 
